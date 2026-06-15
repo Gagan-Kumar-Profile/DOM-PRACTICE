@@ -14,9 +14,18 @@
 
 // console.log(document.querySelector('.text'));
 
-document.querySelector("#title").innerHTML = "Welcome"
+// document.querySelector("#title").innerHTML = "Welcome"
 
-document.querySelector("#title").textContent = "my name is gagan"
+// document.querySelector("#title").textContent = "my name is gagan"
+
+// console.log(document.getElementById('title').classList.add("tool"));
+//
+// console.log(document.getElementById('title').classList.remove("tool"));
+
+// console.log(document.getElementById('title').classList.toggle("tool"));
+
+// console.log(document.getElementById('title').classList.contains("tool"));
+
 
 
 
