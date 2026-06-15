@@ -27,5 +27,13 @@
 // console.log(document.getElementById('title').classList.contains("tool"));
 
 
+let btn = document.getElementById('btn')
+
+let box = document.getElementById('box')
+
+btn.addEventListener("click", () =>{
+    box.classList.toggle("hidden")
+})
+
 
 
